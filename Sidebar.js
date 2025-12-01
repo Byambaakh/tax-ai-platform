@@ -8,6 +8,9 @@ export default function Sidebar() {
         <Link href="/dashboard">
           <span className="hover:text-blue-600 cursor-pointer">Dashboard</span>
         </Link>
+        <Link href="/company">
+          <span className="hover:text-blue-600 cursor-pointer">Company Overview</span>
+        </Link>
       </nav>
     </div>
   );
